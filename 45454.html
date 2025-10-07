@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sunny Grocery Shop</title>
+  <style>
+    /* Global Styles */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    /* Header */
+    header {
+      background-color: #ffcc00;
+      padding: 20px;
+      text-align: center;
+      color: #333;
+    }
+
+    header h1 {
+      margin: 0;
+    }
+
+    /* Marquee */
+    marquee {
+      background-color: #fff3cd;
+      color: #b35c00;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+      text-align: center;
+      padding: 10px 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* Main Content */
+    main {
+      padding: 20px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      clear: both; /* clears float issues */
+    }
+
+    .product-wrapper {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px; /* Horizontal & vertical gap */
+      justify-content: center;
+    }
+
+    .product-wrapper article {
+      flex: 0 1 calc(33.333% - 20px); /* 3 boxes per row with spacing */
+      background-color: #ffffff;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      box-sizing: border-box;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .product-wrapper img {
+      width: 100%;
+      max-height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+      margin-bottom: 15px;
+      box-sizing: border-box;
+    }
+
+    /* Table Styles */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: green;
+      color: white;
+    }
+
+    th, td {
+      border: 1px solid white;
+      padding: 12px;
+      text-align: left;
+    }
+
+    th {
+      background-color: blue;
+    }
+
+    #box_1 {
+      background-color: red;
+    }
+
+    /* Aside */
+    aside {
+      background-color: #e0f7fa;
+      padding: 15px;
+      border-left: 5px solid #00bcd4;
+      margin-top: 20px;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+    }
+
+    /* Left-align the fruit list heading */
+    #list_one {
+      text-align: left;
+      margin: 20px 0 10px 0;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 900px) {
+      .product-wrapper article {
+        flex: 0 1 calc(50% - 20px);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .product-wrapper article {
+        flex: 0 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Sunny Grocery Shop</h1>
+    <p>Freshness Delivered Daily!</p>
+  </header>
+
+  <!-- Marquee -->
+  <marquee behavior="scroll" direction="left">🌞 Welcome to Sunny Grocery Shop - Fresh, Fast & Friendly! 🛒</marquee>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="C:\Users\atharv\Desktop\lalsk\ggg.html">Home</a>
+    <a href="#">Products</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact Us</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Kirana Store Products -->
+    <section class="featured-section">
+      <h2>Kirana Store Products</h2>
+
+      <div class="product-wrapper">
+
+        <!-- Original 20 Articles with Prices -->
+        <article>
+          <h3>🍚 Basmati Rice</h3>
+          <img src="images/rice.jpg" alt="Basmati Rice" />
+          <p>Premium long-grain rice for daily meals.</p>
+          <p><strong>Price:</strong> ₹120/kg</p>
+        </article>
+
+        <article>
+          <h3>🌾 Wheat Flour</h3>
+          <img src="images/flour.jpg" alt="Wheat Flour" />
+          <p>Stone-ground whole wheat atta.</p>
+          <p><strong>Price:</strong> ₹45/kg</p>
+        </article>
+
+        <article>
+          <h3>🧂 Iodized Salt</h3>
+          <img src="images/salt.jpg" alt="Salt" />
+          <p>Pure iodized salt for healthy cooking.</p>
+          <p><strong>Price:</strong> ₹18/500g</p>
+        </article>
+
+        <article>
+          <h3>🍬 Sugar</h3>
+          <img src="images/sugar.jpg" alt="Sugar" />
+          <p>Refined white sugar for tea & sweets.</p>
+          <p><strong>Price:</strong> ₹42/kg</p>
+        </article>
+
+        <article>
+          <h3>🥛 Milk Pack</h3>
+          <img src="images/milk.jpg" alt="Milk" />
+          <p>Full-cream packaged milk (1L).</p>
+          <p><strong>Price:</strong> ₹60/L</p>
+        </article>
+
+        <article>
+          <h3>☕ Tea Leaves</h3>
+          <img src="images/tea.jpg" alt="Tea" />
+          <p>Strong aroma Assam tea blend.</p>
+          <p><strong>Price:</strong> ₹150/250g</p>
+        </article>
+
+        <article>
+          <h3>☕ Coffee Powder</h3>
+          <img src="images/coffee.jpg" alt="Coffee" />
+          <p>Instant coffee for a perfect brew.</p>
+          <p><strong>Price:</strong> ₹90/100g</p>
+        </article>
+
+        <article>
+          <h3>🍪 Biscuits</h3>
+          <img src="images/biscuits.jpg" alt="Biscuits" />
+          <p>Crunchy tea-time biscuits.</p>
+          <p><strong>Price:</strong> ₹25/pack</p>
+        </article>
+
+        <article>
+          <h3>🛢️ Cooking Oil</h3>
+          <img src="images/oil.jpg" alt="Cooking Oil" />
+          <p>Sunflower oil for frying & cooking.</p>
+          <p><strong>Price:</strong> ₹130/L</p>
+        </article>
+
+        <article>
+          <h3>🍲 Maggi Noodles</h3>
+          <img src="images/maggi.jpg" alt="Noodles" />
+          <p>2-minute instant masala noodles.</p>
+          <p><strong>Price:</strong> ₹14/pack</p>
+        </article>
+
+        <article>
+          <h3>🍫 Chocolate</h3>
+          <img src="images/chocolate.jpg" alt="Chocolate" />
+          <p>Delicious milk chocolate bars.</p>
+          <p><strong>Price:</strong> ₹40/bar</p>
+        </article>
+
+        <article>
+          <h3>🧼 Soap</h3>
+          <img src="images/soap.jpg" alt="Soap" />
+          <p>Refreshing herbal bath soap.</p>
+          <p><strong>Price:</strong> ₹35/piece</p>
+        </article>
+
+        <article>
+          <h3>🧴 Shampoo</h3>
+          <img src="images/shampoo.jpg" alt="Shampoo" />
+          <p>Gentle cleansing daily shampoo.</p>
+          <p><strong>Price:</strong> ₹95/180ml</p>
+        </article>
+
+        <article>
+          <h3>🧽 Dishwash Bar</h3>
+          <img src="images/dishwash.jpg" alt="Dishwash" />
+          <p>Strong grease-cutting formula.</p>
+          <p><strong>Price:</strong> ₹20/bar</p>
+        </article>
+
+        <article>
+          <h3>🧻 Tissue Roll</h3>
+          <img src="images/tissue.jpg" alt="Tissue" />
+          <p>Soft 2-ply kitchen tissue roll.</p>
+          <p><strong>Price:</strong> ₹30/roll</p>
+        </article>
+
+        <article>
+          <h3>🧺 Detergent Powder</h3>
+          <img src="images/detergent.jpg" alt="Detergent" />
+          <p>Effective stain removal powder.</p>
+          <p><strong>Price:</strong> ₹80/kg</p>
+        </article>
+
+        <article>
+          <h3>🧃 Fruit Juice</h3>
+          <img src="images/juice.jpg" alt="Fruit Juice" />
+          <p>Fresh mango juice pack.</p>
+          <p><strong>Price:</strong> ₹50/500ml</p>
+        </article>
+
+        <article>
+          <h3>🥫 Canned Beans</h3>
+          <img src="images/beans.jpg" alt="Canned Beans" />
+          <p>Healthy ready-to-eat kidney beans.</p>
+          <p><strong>Price:</strong> ₹60/can</p>
+        </article>
+
+        <article>
+          <h3>🍜 Pasta</h3>
+          <img src="images/pasta.jpg" alt="Pasta" />
+          <p>Italian style penne pasta.</p>
+          <p><strong>Price:</strong> ₹70/pack</p>
+        </article>
+
+        <article>
+          <h3>🥫 Tomato Ketchup</h3>
+          <img src="images/ketchup.jpg" alt="Ketchup" />
+          <p>Sweet & tangy tomato ketchup.</p>
+          <p><strong>Price:</strong> ₹45/bottle</p>
+        </article>
+
+        <article>
+          <h3>🧂 Spices Mix</h3>
+          <img src="images/spices.jpg" alt="Spices Mix" />
+          <p>Authentic garam masala blend.</p>
+          <p><strong>Price:</strong> ₹90/100g</p>
+        </article>
+      </div>
+    </section>
+
+
+<section>
+  <h2>Kirana Store Products List (100 Items)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Availability</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Basmati Rice (1kg)</td><td>₹120</td><td>In Stock</td></tr>
+      <tr><td>Wheat Flour (1kg)</td><td>₹45</td><td>In Stock</td></tr>
+      <tr id="box_1"><td>Iodized Salt (500g)</td><td>₹18</td><td>Out of Stock</td></tr>
+      <tr><td>Sugar (1kg)</td><td>₹42</td><td>In Stock</td></tr>
+      <tr><td>Milk Pack (1L)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr id="box_1"><td>Tea Leaves (250g)</td><td>₹150</td><td>Out of Stock</td></tr>
+      <tr><td>Coffee Powder (100g)</td><td>₹90</td><td>In Stock</td></tr>
+      <tr><td>Biscuits (pack)</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Cooking Oil (1L)</td><td>₹130</td><td>In Stock</td></tr>
+      <tr><td>Maggi Noodles (pack)</td><td>₹14</td><td>In Stock</td></tr>
+      <tr id="box_1"><td>Chocolate (bar)</td><td>₹40</td><td>Out of Stock</td></tr>
+      <tr><td>Soap (piece)</td><td>₹35</td><td>In Stock</td></tr>
+      <tr><td>Shampoo (180ml)</td><td>₹95</td><td>In Stock</td></tr>
+      <tr><td>Dishwash Bar (piece)</td><td>₹20</td><td>In Stock</td></tr>
+      <tr><td>Tissue Roll</td><td>₹30</td><td>In Stock</td></tr>
+      <tr id="box_1"><td>Detergent Powder (500g)</td><td>₹55</td><td>Out of Stock</td></tr>
+      <tr><td>Green Tea (box)</td><td>₹120</td><td>In Stock</td></tr>
+      <tr><td>Juice Pack (200ml)</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Pickles (250g)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Dal (Lentils) (1kg)</td><td>₹75</td><td>In Stock</td></tr>
+      <tr><td>Toothpaste (150g)</td><td>₹55</td><td>In Stock</td></tr>
+      <tr><td>Ice Cream Cup</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Peanuts (200g)</td><td>₹30</td><td>In Stock</td></tr>
+      <tr><td>Honey (250g)</td><td>₹99</td><td>In Stock</td></tr>
+      <tr><td>Coconut Oil (100ml)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Body Lotion (200ml)</td><td>₹110</td><td>In Stock</td></tr>
+      <tr><td>Glucose Drink (pack)</td><td>₹45</td><td>In Stock</td></tr>
+      <tr><td>Salted Snacks (pack)</td><td>₹35</td><td>In Stock</td></tr>
+      <tr><td>Butter (200g)</td><td>₹85</td><td>In Stock</td></tr>
+      <tr><td>Cheese (100g)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Eggs (12 pcs)</td><td>₹70</td><td>In Stock</td></tr>
+      <tr><td>Fresh Yogurt (500g)</td><td>₹50</td><td>In Stock</td></tr>
+      <tr><td>Cornflakes (box)</td><td>₹90</td><td>In Stock</td></tr>
+      <tr><td>Pulses Mix (1kg)</td><td>₹80</td><td>In Stock</td></tr>
+      <tr><td>Instant Coffee (50g)</td><td>₹75</td><td>In Stock</td></tr>
+      <tr><td>Fruit Jam (200g)</td><td>₹45</td><td>In Stock</td></tr>
+      <tr><td>Mayonnaise (250g)</td><td>₹65</td><td>In Stock</td></tr>
+      <tr><td>Tomato Ketchup (500g)</td><td>₹50</td><td>In Stock</td></tr>
+      <tr><td>Cooking Spices (100g)</td><td>₹40</td><td>In Stock</td></tr>
+      <tr><td>Peanut Butter (200g)</td><td>₹70</td><td>In Stock</td></tr>
+      <tr><td>Chocolates (pack)</td><td>₹150</td><td>In Stock</td></tr>
+      <tr><td>Soft Drinks (1L)</td><td>₹40</td><td>In Stock</td></tr>
+      <tr><td>Energy Drink (250ml)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Mineral Water (1L)</td><td>₹20</td><td>In Stock</td></tr>
+      <tr><td>Fresh Bread (loaf)</td><td>₹30</td><td>In Stock</td></tr>
+      <tr><td>Cookies (pack)</td><td>₹45</td><td>In Stock</td></tr>
+      <tr><td>Jamuns (500g)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Fresh Apples (1kg)</td><td>₹90</td><td>In Stock</td></tr>
+      <tr><td>Oranges (1kg)</td><td>₹70</td><td>In Stock</td></tr>
+      <tr><td>Bananas (1kg)</td><td>₹40</td><td>In Stock</td></tr>
+      <tr><td>Mangoes (1kg)</td><td>₹120</td><td>In Stock</td></tr>
+      <tr><td>Green Grapes (1kg)</td><td>₹85</td><td>In Stock</td></tr>
+      <tr><td>Potatoes (1kg)</td><td>₹20</td><td>In Stock</td></tr>
+      <tr><td>Onions (1kg)</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Carrots (1kg)</td><td>₹30</td><td>In Stock</td></tr>
+      <tr><td>Tomatoes (1kg)</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Green Chillies (100g)</td><td>₹10</td><td>In Stock</td></tr>
+      <tr><td>Cucumbers (1kg)</td><td>₹30</td><td>In Stock</td></tr>
+      <tr><td>Coriander (bunch)</td><td>₹15</td><td>In Stock</td></tr>
+      <tr><td>Ginger (100g)</td><td>₹20</td><td>In Stock</td></tr>
+      <tr><td>Garlic (100g)</td><td>₹25</td><td>In Stock</td></tr>
+      <tr><td>Turmeric Powder (100g)</td><td>₹40</td><td>In Stock</td></tr>
+      <tr><td>Cumin Seeds (100g)</td><td>₹30</td><td>In Stock</td></tr>
+      <tr><td>Mustard Seeds (100g)</td><td>₹20</td><td>In Stock</td></tr>
+      <tr><td>Cardamom (50g)</td><td>₹70</td><td>In Stock</td></tr>
+      <tr><td>Cloves (50g)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Bay Leaves (10g)</td><td>₹15</td><td>In Stock</td></tr>
+      <tr><td>Black Pepper (100g)</td><td>₹80</td><td>In Stock</td></tr>
+      <tr><td>Red Chilli Powder (100g)</td><td>₹40</td><td>In Stock</td></tr>
+      <tr><td>Salt (1kg)</td><td>₹18</td><td>In Stock</td></tr>
+      <tr><td>Refined Oil (1L)</td><td>₹120</td><td>In Stock</td></tr>
+      <tr><td>Olive Oil (500ml)</td><td>₹250</td><td>In Stock</td></tr>
+      <tr><td>Peas (frozen, 500g)</td><td>₹60</td><td>In Stock</td></tr>
+      <tr><td>Frozen Corn (500g)</td><td>₹65</td><td>In Stock</td></tr>
+      <tr><td>Frozen Mixed Veggies (500g)</td><td>₹70</td><td>In Stock</td></tr>
+      <tr><td>Frozen Chicken (1kg)</td><td>₹250</td><td>In Stock</td></tr>
+      <tr><td>Frozen Fish (1kg)</td><td>₹300</td><td>In Stock</td></tr>
+      <tr><td>Egg Powder (200g)</td><td>₹80</td><td>In Stock</td></tr>
+      <tr><td>Milk Powder (500g)</td><td>₹180</td><td>In Stock</td></tr>
+      <tr><td>Condensed Milk (400g)</td><td>₹110</td><td>In Stock</td></tr>
+      <tr><td>Cooking Cream (250ml)</td><td>₹90</td><td>In Stock</td></tr>
+      <tr><td>Fresh Cream (200ml)</td><td>₹75</td><td>In Stock</td></tr>
+      <tr><td>Corn Oil (1L)</td><td>₹130</td><td>In Stock</td></tr>
+      <tr><td>Sunflower Oil (1L)</td><td>₹125</td><td>In Stock</td></tr>
+    </tbody>
+  </table>
+</section>
+
+    <!-- Aside -->
+    <aside>
+      <h3>Special Offer</h3>
+      <p>Get 10% off on all organic products this week!</p>
+    </aside>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Sunny Grocery Shop. Visit us: <a href="https://sunnygrocerystore.com" target="_blank" rel="noopener">sunnygrocerystore.com</a></p>
+  </footer>
+
+</body>
+</html>
